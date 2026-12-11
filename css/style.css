@@ -1723,6 +1723,22 @@ body.offcanvas {
   text-decoration: underline;
 }
 
+.embodichain-pub {
+  align-items: center;
+  padding-block: 10px;
+}
+
+.embodichain-pub .pub-thumb img {
+  width: 112%;
+  margin-left: 12px;
+  margin-top: 0;
+}
+
+.embodichain-pub .pub-content,
+.embodichain-pub .pub-links {
+  margin-bottom: 0;
+}
+
 /* ===== 移动端适配 ===== */
 @media (max-width: 768px) {
   .selected-pub-card {
@@ -1731,6 +1747,21 @@ body.offcanvas {
 
   .pub-thumb {
     width: 100%;
+  }
+
+  .embodichain-pub {
+    align-items: stretch;
+    gap: 10px;
+    padding-inline: 10px;
+  }
+
+  .embodichain-pub .pub-thumb img {
+    width: 94%;
+    margin-left: 0;
+  }
+
+  .embodichain-pub .pub-content {
+    margin-inline: 0;
   }
 }
 
