@@ -1670,6 +1670,17 @@ body.offcanvas {
   margin-top: 6px;
 }
 
+@media (min-width: 769px) {
+  .pub-thumb .learning-to-recover-thumbnail {
+    width: 125%;
+    margin-top: 14px;
+  }
+
+  .learning-to-recover-list-item {
+    margin-inline-end: -18px;
+  }
+}
+
 /* ===== ICLR 标签：左上角覆盖 ===== */
 .badge-on-thumb {
   position: absolute;
